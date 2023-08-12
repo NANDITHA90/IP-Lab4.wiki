@@ -49,4 +49,11 @@ Since this lab is about TCP rather than HTTP, let’s change Wireshark’s “li
 - ![image](https://github.com/NANDITHA90/IP-Lab4/assets/85455463/c0d33caa-2a4e-4869-bd89-6b970409087c)
 - ![image](https://github.com/NANDITHA90/IP-Lab4/assets/85455463/40a1d859-eb14-4da5-8b2c-3f81dbfab0f0)
 
-
+### **g)** LENGTH
+- Length of each of the first six TCP Segments :
+  - 1st Segment : 565
+  - 2nd Segment : 1460
+  - 3rd Segment : 1460
+  - 4th Segment : 1460
+  - 5th Segment : 1460
+  - 6th Segment : 1460
